@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 160 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
+  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 162 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
 </div>
 
-A hand-curated directory of **160** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
+A hand-curated directory of **162** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
 
 > [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
-**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 160 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
+**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 162 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
 
 ## Contents
 
@@ -20,10 +20,10 @@ A hand-curated directory of **160** useful, inspiring and trustworthy websites f
 | 05 | [Productivity & Collaboration](#productivity--collaboration) | Note-taking, planning, whiteboards, and research organizers. | 16 |
 | 06 | [Privacy & Security](#privacy--security) | Practical tools and trusted guidance for staying safer online. | 12 |
 | 07 | [News, Ideas & Long Reads](#news-ideas--long-reads) | Reporting, analysis, and essays worth making time for. | 19 |
-| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 26 |
+| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 28 |
 | 09 | [Open Source & Communities](#open-source--communities) | Places to host code, discover projects, and learn from other builders. | 10 |
 | 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 11 |
-| | **Total** | **Ten categories, one carefully kept list** | **160** |
+| | **Total** | **Ten categories, one carefully kept list** | **162** |
 
 ## Start here
 
@@ -218,6 +218,7 @@ Six places that show what this list is about:
 - **[DleCentral](https://dlecentral.com/)** — Curated directory and home to original daily browser puzzle games (word, movie, spy-grid, and emoji dailies) with instant play and no login.
 - **[Free Printer Test Page](https://freeprintertestpage.com/)** — Free browser generator for color, CMYK, and black nozzle-check printer test PDFs in A4 and US Letter with no signup.
 - **[GradeCalculator.top](https://gradecalculator.top/)** — Suite of 26 client-side grade, final exam, curve, and GPA calculators covering weighted and unweighted scales, with no login or cookies.
+- **[Gravel Calculator](https://gravel-calculator-six.vercel.app/)** — Free calculator for tons, cubic yards and bags of gravel for a driveway, path, patio or shed base, from area and depth, with no signup.
 - **[Gym Dues Compare](https://gymduescompare.com/)** — Free calculator that compares two gym membership quotes by first-year cost and cost per visit.
 - **[Health Vietnam](https://healthvietnam.com/)** — Free browser-private clinical calculators, 52 evidence-based health quizzes, localized medical methodology guides, and a 134,700+ Vietnam medical facility directory with Zero-PHI guarantees and zero-auth remote MCP.
 - **[Indemnité 2027](https://indemnite2027.com/)** — Free browser-private French severance and rupture conventionnelle net-pay calculator comparing 2026 statutory rules with the PLF 2027 1 PASS social cap, including CSG/CRDS at 9.7%, CGI Art. 80 duodecies exemptions, and Art. 163-0 A quotient tax; MIT-licensed reference formulas.
@@ -227,6 +228,7 @@ Six places that show what this list is about:
 - **[QR Code Monkey](https://www.qrcode-monkey.com/)** — Custom QR code generator with high-resolution export options.
 - **[RandomMovie](https://randommovie.app/)** — Free, no-login random movie and TV picker with genre, decade, and streaming filters, group swipe rooms, and a daily movie quiz.
 - **[Rolo8](https://rolo8.com/)** — Free no-sign-up Magic 8 Ball and decision tool with classic, witty, yes-or-no, and custom answer sets.
+- **[Sofia Instagram Character Counter](https://www.sofia-post.com/en/tools/character-counter/instagram)** — Check a draft Instagram caption against the 2,200-character limit for free without an account.
 - **[SoundboardTap](https://soundboardtap.com/)** — Free browser soundboard with 376 synthesized Web Audio pads, a custom pad mixer, and 16-bit WAV export without login.
 - **[Speedtest by Ookla](https://www.speedtest.net/)** — Measure internet connection speed, latency, and jitter.
 - **[SpinWheelSocial](https://spinwheelsocial.com/wheel-of-names)** — Free browser wheel spinner for classrooms, team standups, and giveaways with Web Crypto randomness, shareable wheel links, and no sign-up.
@@ -289,4 +291,4 @@ Released under the [MIT License](LICENSE).
 
 Curated and maintained by [@kevxcode](https://github.com/kevxcode).
 
-<div align="center"><sub>160 sites · 10 categories · 0 affiliate links</sub></div>
+<div align="center"><sub>162 sites · 10 categories · 0 affiliate links</sub></div>
