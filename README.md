@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 167 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
+  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 171 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
 </div>
 
-A hand-curated directory of **167** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
+A hand-curated directory of **171** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
 
 > [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
-**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 167 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
+**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 171 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
 
 ## Contents
 
@@ -20,10 +20,10 @@ A hand-curated directory of **167** useful, inspiring and trustworthy websites f
 | 05 | [Productivity & Collaboration](#productivity--collaboration) | Note-taking, planning, whiteboards, and research organizers. | 16 |
 | 06 | [Privacy & Security](#privacy--security) | Practical tools and trusted guidance for staying safer online. | 12 |
 | 07 | [News, Ideas & Long Reads](#news-ideas--long-reads) | Reporting, analysis, and essays worth making time for. | 19 |
-| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 32 |
+| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 36 |
 | 09 | [Open Source & Communities](#open-source--communities) | Places to host code, discover projects, and learn from other builders. | 10 |
 | 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 11 |
-| | **Total** | **Ten categories, one carefully kept list** | **167** |
+| | **Total** | **Ten categories, one carefully kept list** | **171** |
 
 ## Start here
 
@@ -216,6 +216,8 @@ Six places that show what this list is about:
 - **[BestJSON](https://bestjson.com/)** — Browser-local suite of 27 JSON tools to format, validate, repair, and diff data while preserving original number tokens.
 - **[Birthday Countdown](https://birthdaycountdown.me/)** — Friends share one link to write private notes that open one day at a time before a birthday.
 - **[block-o-mat](https://block-o-mat.com/)** — Free, unofficial building instructions for new models made from the pieces of LEGO sets you already own, with 3D steps, PDFs, and a set finder.
+- **[Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/)** — Convert up to ten HEIC or HEIF photos (30 MB each) to JPEG in the browser for free and download them individually or as a ZIP.
+- **[Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/)** — Draw a signature, position it on a PDF up to 30 MB and save a signed copy for free in your browser.
 - **[CleanVideoSound](https://cleanvideosound.com/)** — Browser-local video audio cleanup: remove background music and noise, mute, extract audio, and remux MP4 files without uploading, with free 30-second AI previews.
 - **[CloudConvert](https://cloudconvert.com/)** — Convert documents, images, audio, video, and more between formats.
 - **[Compare Two Lists](https://comparetwolists.net/)** — Compare two pasted or imported lists in the browser to find missing, shared, and repeated entries without an account.
@@ -229,6 +231,7 @@ Six places that show what this list is about:
 - **[Indemnité 2027](https://indemnite2027.com/)** — Free browser-private French severance and rupture conventionnelle net-pay calculator comparing 2026 statutory rules with the PLF 2027 1 PASS social cap, including CSG/CRDS at 9.7%, CGI Art. 80 duodecies exemptions, and Art. 163-0 A quotient tax; MIT-licensed reference formulas.
 - **[IT-Tools](https://it-tools.tech/)** — Open-source collection of handy developer and everyday utilities in the browser.
 - **[JSON Formatter](https://jsonformatter.org/)** — Format, validate, and minify JSON in the browser.
+- **[LobbyClip](https://www.lobbyclip.com/)** — Free browser previews and PNG downloads for two-photo layouts, with a separate paid Hotel Lobby-style duo-video feature and a limited video trial.
 - **[PassApprove](https://passapprove.com/)** — Browser-local checks and free previews for Irish, New Zealand, Singapore, and US passport or visa photos, with a one-time fee for clean exports.
 - **[PDF24](https://www.pdf24.org/en/)** — Free browser and desktop tools for merging, converting, and editing PDFs.
 - **[QR Code Monkey](https://www.qrcode-monkey.com/)** — Custom QR code generator with high-resolution export options.
@@ -297,4 +300,4 @@ Released under the [MIT License](LICENSE).
 
 Curated and maintained by [@kevxcode](https://github.com/kevxcode).
 
-<div align="center"><sub>167 sites · 10 categories · 0 affiliate links</sub></div>
+<div align="center"><sub>171 sites · 10 categories · 0 affiliate links</sub></div>
