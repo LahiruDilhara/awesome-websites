@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 162 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
+  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 167 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
 </div>
 
-A hand-curated directory of **162** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
+A hand-curated directory of **167** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
 
 > [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
-**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 162 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
+**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 167 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
 
 ## Contents
 
@@ -15,15 +15,15 @@ A hand-curated directory of **162** useful, inspiring and trustworthy websites f
 | :---: | :--- | :--- | ---: |
 | 01 | [Learning & Research](#learning--research) | Free courses, reference works, and primary sources for curious minds. | 14 |
 | 02 | [Developer Tools & Practice](#developer-tools--practice) | Documentation, playgrounds, and communities for people who build software. | 20 |
-| 03 | [Design, Typography & Visual Assets](#design-typography--visual-assets) | Inspiration, colors, type, icons, and free media for visual work. | 17 |
+| 03 | [Design, Typography & Visual Assets](#design-typography--visual-assets) | Inspiration, colors, type, icons, and free media for visual work. | 18 |
 | 04 | [AI & Data](#ai--data) | Assistants, learning resources, datasets, and tools for working with models and data. | 15 |
 | 05 | [Productivity & Collaboration](#productivity--collaboration) | Note-taking, planning, whiteboards, and research organizers. | 16 |
 | 06 | [Privacy & Security](#privacy--security) | Practical tools and trusted guidance for staying safer online. | 12 |
 | 07 | [News, Ideas & Long Reads](#news-ideas--long-reads) | Reporting, analysis, and essays worth making time for. | 19 |
-| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 28 |
+| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 32 |
 | 09 | [Open Source & Communities](#open-source--communities) | Places to host code, discover projects, and learn from other builders. | 10 |
 | 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 11 |
-| | **Total** | **Ten categories, one carefully kept list** | **162** |
+| | **Total** | **Ten categories, one carefully kept list** | **167** |
 
 ## Start here
 
@@ -107,6 +107,7 @@ Six places that show what this list is about:
 - **[Google Fonts](https://fonts.google.com/)** — Large library of open-source fonts, icons, and font pairing tools.
 - **[HeadBop](https://headbopper.com/)** — Browser editor for beat-synced photo animation with free local vector and video export plus optional credit-based cloud AI.
 - **[Iconify](https://iconify.design/)** — Search and integrate icons from many open-source icon sets.
+- **[KaomojiCopy](https://kaomojicopy.org/)** — Copy kaomoji, symbols, and emoji from categorized libraries or build custom Japanese text faces, free and ad-free with no account required.
 - **[Land-book](https://land-book.com/)** — Gallery of polished website landing pages grouped by style and purpose.
 - **[Lucide](https://lucide.dev/)** — Open-source icon library with consistent, customizable symbols.
 - **[Pexels](https://www.pexels.com/)** — Free stock photos and videos contributed by creators.
@@ -212,8 +213,11 @@ Six places that show what this list is about:
 *Small browser tools that solve common problems quickly.*
 
 - **[Archive.today](https://archive.ph/)** — Save and view snapshots of web pages, including ones that change or disappear.
+- **[BestJSON](https://bestjson.com/)** — Browser-local suite of 27 JSON tools to format, validate, repair, and diff data while preserving original number tokens.
+- **[block-o-mat](https://block-o-mat.com/)** — Free, unofficial building instructions for new models made from the pieces of LEGO sets you already own, with 3D steps, PDFs, and a set finder.
 - **[CleanVideoSound](https://cleanvideosound.com/)** — Browser-local video audio cleanup: remove background music and noise, mute, extract audio, and remux MP4 files without uploading, with free 30-second AI previews.
 - **[CloudConvert](https://cloudconvert.com/)** — Convert documents, images, audio, video, and more between formats.
+- **[Compare Two Lists](https://comparetwolists.net/)** — Compare two pasted or imported lists in the browser to find missing, shared, and repeated entries without an account.
 - **[DeepL](https://www.deepl.com/translator)** — Machine translation and writing tools known for natural-sounding output.
 - **[DleCentral](https://dlecentral.com/)** — Curated directory and home to original daily browser puzzle games (word, movie, spy-grid, and emoji dailies) with instant play and no login.
 - **[Free Printer Test Page](https://freeprintertestpage.com/)** — Free browser generator for color, CMYK, and black nozzle-check printer test PDFs in A4 and US Letter with no signup.
@@ -224,6 +228,7 @@ Six places that show what this list is about:
 - **[Indemnité 2027](https://indemnite2027.com/)** — Free browser-private French severance and rupture conventionnelle net-pay calculator comparing 2026 statutory rules with the PLF 2027 1 PASS social cap, including CSG/CRDS at 9.7%, CGI Art. 80 duodecies exemptions, and Art. 163-0 A quotient tax; MIT-licensed reference formulas.
 - **[IT-Tools](https://it-tools.tech/)** — Open-source collection of handy developer and everyday utilities in the browser.
 - **[JSON Formatter](https://jsonformatter.org/)** — Format, validate, and minify JSON in the browser.
+- **[PassApprove](https://passapprove.com/)** — Browser-local checks and free previews for Irish, New Zealand, Singapore, and US passport or visa photos, with a one-time fee for clean exports.
 - **[PDF24](https://www.pdf24.org/en/)** — Free browser and desktop tools for merging, converting, and editing PDFs.
 - **[QR Code Monkey](https://www.qrcode-monkey.com/)** — Custom QR code generator with high-resolution export options.
 - **[RandomMovie](https://randommovie.app/)** — Free, no-login random movie and TV picker with genre, decade, and streaming filters, group swipe rooms, and a daily movie quiz.
@@ -291,4 +296,4 @@ Released under the [MIT License](LICENSE).
 
 Curated and maintained by [@kevxcode](https://github.com/kevxcode).
 
-<div align="center"><sub>162 sites · 10 categories · 0 affiliate links</sub></div>
+<div align="center"><sub>167 sites · 10 categories · 0 affiliate links</sub></div>
