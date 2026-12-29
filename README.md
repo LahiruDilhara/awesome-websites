@@ -214,6 +214,7 @@ Six places that show what this list is about:
 
 - **[Archive.today](https://archive.ph/)** — Save and view snapshots of web pages, including ones that change or disappear.
 - **[BestJSON](https://bestjson.com/)** — Browser-local suite of 27 JSON tools to format, validate, repair, and diff data while preserving original number tokens.
+- **[Birthday Countdown](https://birthdaycountdown.me/)** — Friends share one link to write private notes that open one day at a time before a birthday.
 - **[block-o-mat](https://block-o-mat.com/)** — Free, unofficial building instructions for new models made from the pieces of LEGO sets you already own, with 3D steps, PDFs, and a set finder.
 - **[CleanVideoSound](https://cleanvideosound.com/)** — Browser-local video audio cleanup: remove background music and noise, mute, extract audio, and remux MP4 files without uploading, with free 30-second AI previews.
 - **[CloudConvert](https://cloudconvert.com/)** — Convert documents, images, audio, video, and more between formats.
