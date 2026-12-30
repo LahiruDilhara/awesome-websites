@@ -1,0 +1,26 @@
+documentation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.md"
+
+website:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "docs/**"
+          - "scripts/build_site.py"
+          - "scripts/site_template.html"
+
+assets:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "assets/**"
+
+scripts:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "scripts/**"
+
+github-actions:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**"
