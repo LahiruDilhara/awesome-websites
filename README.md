@@ -1,29 +1,29 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 171 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
+  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 174 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
 </div>
 
-A hand-curated directory of **171** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
+A hand-curated directory of **174** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
 
 > [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
-**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 171 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
+**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 174 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
 
 ## Contents
 
 | # | Category | What you'll find | Sites |
 | :---: | :--- | :--- | ---: |
-| 01 | [Learning & Research](#learning--research) | Free courses, reference works, and primary sources for curious minds. | 14 |
+| 01 | [Learning & Research](#learning--research) | Free courses, reference works, and primary sources for curious minds. | 15 |
 | 02 | [Developer Tools & Practice](#developer-tools--practice) | Documentation, playgrounds, and communities for people who build software. | 20 |
 | 03 | [Design, Typography & Visual Assets](#design-typography--visual-assets) | Inspiration, colors, type, icons, and free media for visual work. | 18 |
 | 04 | [AI & Data](#ai--data) | Assistants, learning resources, datasets, and tools for working with models and data. | 15 |
-| 05 | [Productivity & Collaboration](#productivity--collaboration) | Note-taking, planning, whiteboards, and research organizers. | 16 |
+| 05 | [Productivity & Collaboration](#productivity--collaboration) | Note-taking, planning, whiteboards, and research organizers. | 17 |
 | 06 | [Privacy & Security](#privacy--security) | Practical tools and trusted guidance for staying safer online. | 12 |
 | 07 | [News, Ideas & Long Reads](#news-ideas--long-reads) | Reporting, analysis, and essays worth making time for. | 19 |
-| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 36 |
+| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 37 |
 | 09 | [Open Source & Communities](#open-source--communities) | Places to host code, discover projects, and learn from other builders. | 10 |
 | 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 11 |
-| | **Total** | **Ten categories, one carefully kept list** | **171** |
+| | **Total** | **Ten categories, one carefully kept list** | **174** |
 
 ## Start here
 
@@ -63,6 +63,7 @@ Six places that show what this list is about:
 - **[US Soccer Coaching License Pathway Guide](https://soccer-coaching-license-two.vercel.app/)** — Independent guide to U.S. Soccer coaching licenses from Grassroots to Pro, with prerequisites, course length, published host fees, and a next-step finder.
 - **[Wikipedia](https://www.wikipedia.org/)** — Collaborative encyclopedia with millions of articles in hundreds of languages.
 - **[Wolfram MathWorld](https://mathworld.wolfram.com/)** — Extensive mathematics reference covering formulas, concepts, and biographies.
+- **[Zigrove](https://zigrove.com/learn/index.html)** — Free, no-login guides in English explain how to recognise Chinese characters, read Mandarin tone marks and type pinyin.
 
 <p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
 
@@ -148,6 +149,7 @@ Six places that show what this list is about:
 - **[draw.io](https://app.diagrams.net/)** — Free diagramming tool for flowcharts, UML, network diagrams, and more.
 - **[Excalidraw](https://excalidraw.com/)** — Hand-drawn-style whiteboard for sketching diagrams and collaborating live.
 - **[Figma](https://www.figma.com/)** — Collaborative interface design, prototyping, and design-system platform.
+- **[Free Custom Domain Email](https://freecustomdomain.email/)** — Free plan for hosting up to ten private mailboxes on one custom domain, with 500 MB of shared storage, webmail, IMAP and SMTP.
 - **[Linear](https://linear.app/)** — Streamlined issue tracking and project planning for product teams.
 - **[Miro](https://miro.com/)** — Collaborative online whiteboard for workshops, mapping, and planning.
 - **[Notion](https://www.notion.com/)** — Connected workspace for notes, documents, wikis, and projects.
@@ -218,6 +220,7 @@ Six places that show what this list is about:
 - **[block-o-mat](https://block-o-mat.com/)** — Free, unofficial building instructions for new models made from the pieces of LEGO sets you already own, with 3D steps, PDFs, and a set finder.
 - **[Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/)** — Convert up to ten HEIC or HEIF photos (30 MB each) to JPEG in the browser for free and download them individually or as a ZIP.
 - **[Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/)** — Draw a signature, position it on a PDF up to 30 MB and save a signed copy for free in your browser.
+- **[Buy Button Check](https://waycheck-labs.xiayi-3251.chatgpt.site/buy-button-check)** — Free browser tool that checks saved product-page HTML for purchase links with the same label pointing to different destinations, without uploading the file.
 - **[CleanVideoSound](https://cleanvideosound.com/)** — Browser-local video audio cleanup: remove background music and noise, mute, extract audio, and remux MP4 files without uploading, with free 30-second AI previews.
 - **[CloudConvert](https://cloudconvert.com/)** — Convert documents, images, audio, video, and more between formats.
 - **[Compare Two Lists](https://comparetwolists.net/)** — Compare two pasted or imported lists in the browser to find missing, shared, and repeated entries without an account.
@@ -300,4 +303,4 @@ Released under the [MIT License](LICENSE).
 
 Curated and maintained by [@kevxcode](https://github.com/kevxcode).
 
-<div align="center"><sub>171 sites · 10 categories · 0 affiliate links</sub></div>
+<div align="center"><sub>174 sites · 10 categories · 0 affiliate links</sub></div>
