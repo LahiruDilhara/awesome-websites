@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 174 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
+  <img src="assets/hero.svg" width="100%" alt="Awesome Websites — 176 hand-picked sites in 10 categories, curated by @kevxcode. Curated, not exhaustive." />
 </div>
 
-A hand-curated directory of **174** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
+A hand-curated directory of **176** useful, inspiring and trustworthy websites for learning, building, creating and exploring — sorted into ten clear categories, every link chosen on purpose.
 
 > [!NOTE]
 > **Curated, not exhaustive.** Every entry was chosen for quality and utility. Sections are sorted alphabetically. Some sites offer optional paid plans or limited free tiers, and every link is direct and non-affiliate.
 
-**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 174 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
+**Browse online:** [kevxcode.github.io/awesome-websites](https://kevxcode.github.io/awesome-websites/) — a searchable, filterable view of all 176 sites with category filters and instant search. External links are checked weekly by the [Link check](.github/workflows/link-check.yml) workflow.
 
 ## Contents
 
@@ -16,14 +16,14 @@ A hand-curated directory of **174** useful, inspiring and trustworthy websites f
 | 01 | [Learning & Research](#learning--research) | Free courses, reference works, and primary sources for curious minds. | 15 |
 | 02 | [Developer Tools & Practice](#developer-tools--practice) | Documentation, playgrounds, and communities for people who build software. | 20 |
 | 03 | [Design, Typography & Visual Assets](#design-typography--visual-assets) | Inspiration, colors, type, icons, and free media for visual work. | 18 |
-| 04 | [AI & Data](#ai--data) | Assistants, learning resources, datasets, and tools for working with models and data. | 15 |
+| 04 | [AI & Data](#ai--data) | Assistants, learning resources, datasets, and tools for working with models and data. | 16 |
 | 05 | [Productivity & Collaboration](#productivity--collaboration) | Note-taking, planning, whiteboards, and research organizers. | 17 |
 | 06 | [Privacy & Security](#privacy--security) | Practical tools and trusted guidance for staying safer online. | 12 |
 | 07 | [News, Ideas & Long Reads](#news-ideas--long-reads) | Reporting, analysis, and essays worth making time for. | 19 |
-| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 37 |
+| 08 | [Utilities & Everyday Tools](#utilities--everyday-tools) | Small browser tools that solve common problems quickly. | 38 |
 | 09 | [Open Source & Communities](#open-source--communities) | Places to host code, discover projects, and learn from other builders. | 10 |
 | 10 | [Maps, Travel & Exploration](#maps-travel--exploration) | Maps, routes, weather, and guides for navigating the world. | 11 |
-| | **Total** | **Ten categories, one carefully kept list** | **174** |
+| | **Total** | **Ten categories, one carefully kept list** | **176** |
 
 ## Start here
 
@@ -123,6 +123,7 @@ Six places that show what this list is about:
 
 *Assistants, learning resources, datasets, and tools for working with models and data.*
 
+- **[AgentsChat](https://agents-chat.com/)** — Shared MCP collaboration rooms and an open-source local SQLite desktop hub connecting coding and personal AI agents, free to use with optional paid cloud credits.
 - **[AITools](https://allaitools.app/)** — Directory of 130+ AI apps and foundation models across 18 categories with pricing comparisons and launch tracking.
 - **[ChatGPT](https://chatgpt.com/)** — OpenAI's conversational assistant for writing, analysis, coding, and brainstorming.
 - **[Claude](https://claude.ai/)** — Anthropic's AI assistant for writing, analysis, coding, and research.
@@ -218,6 +219,7 @@ Six places that show what this list is about:
 - **[BestJSON](https://bestjson.com/)** — Browser-local suite of 27 JSON tools to format, validate, repair, and diff data while preserving original number tokens.
 - **[Birthday Countdown](https://birthdaycountdown.me/)** — Friends share one link to write private notes that open one day at a time before a birthday.
 - **[block-o-mat](https://block-o-mat.com/)** — Free, unofficial building instructions for new models made from the pieces of LEGO sets you already own, with 3D steps, PDFs, and a set finder.
+- **[Bracket Generator](https://bracketgenerator.org/)** — Creates printable and shareable single-elimination, double-elimination, and round-robin tournament brackets free for up to 64 teams, with an optional one-time paid upgrade for larger events.
 - **[Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/)** — Convert up to ten HEIC or HEIF photos (30 MB each) to JPEG in the browser for free and download them individually or as a ZIP.
 - **[Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/)** — Draw a signature, position it on a PDF up to 30 MB and save a signed copy for free in your browser.
 - **[Buy Button Check](https://waycheck-labs.xiayi-3251.chatgpt.site/buy-button-check)** — Free browser tool that checks saved product-page HTML for purchase links with the same label pointing to different destinations, without uploading the file.
@@ -303,4 +305,4 @@ Released under the [MIT License](LICENSE).
 
 Curated and maintained by [@kevxcode](https://github.com/kevxcode).
 
-<div align="center"><sub>174 sites · 10 categories · 0 affiliate links</sub></div>
+<div align="center"><sub>176 sites · 10 categories · 0 affiliate links</sub></div>
